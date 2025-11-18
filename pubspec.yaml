@@ -57,12 +57,11 @@ flutter:
   # the material Icons class.
   uses-material-design: true
   assets:
-     - assets/dice-6/dice-1.png
-     - assets/dice-6/dice-2.png
-     - assets/dice-6/dice-3.png
-     - assets/dice-6/dice-4.png
-     - assets/dice-6/dice-5.png
-     - assets/dice-6/dice-6.png
+    - assets/w4-s2/bird.jpg
+    - assets/w4-s2/bird2.jpg
+    - assets/w4-s2/girl.jpg
+    - assets/w4-s2/insect.jpg
+    - assets/w4-s2/man.jpg
 
   # To add assets to your application, add an assets section, like this:
   # assets:
