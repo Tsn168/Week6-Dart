@@ -22,6 +22,7 @@ class MyImgaeViewer extends StatefulWidget {
 
 class _MyImgaeViewerState extends State<MyImgaeViewer> {
   int currentIndex = 0;
+
   void viewPrevious() {
     setState(() {
       if (currentIndex > 0) {
@@ -71,3 +72,5 @@ class _MyImgaeViewerState extends State<MyImgaeViewer> {
     );
   }
 }
+// Q1 - the type of state that i need to keep is currentIndex , which it represent the whole image
+// Q2 - Base on the widget tree, the widget that wrap into stateful widget is Image widget, because it load the diffrent image base on
